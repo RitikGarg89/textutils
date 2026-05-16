@@ -1,0 +1,35 @@
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.heading {
+    color: purple;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.text-box {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid purple;
+    outline: none;
+}
+
+.btn {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: darkmagenta;
+}

@@ -1,0 +1,31 @@
+.navbar {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 35px;
+}
+
+.light {
+    background-color: purple;
+    color: white;
+}
+
+.dark {
+    background-color: #333;
+    color: white;
+}
+
+.btn-mode {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 31px;
+    width: fit-content;
+}
+
+.btn-mode:hover {
+    background-color: #333;
+    color: white;
+}
